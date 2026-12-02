@@ -1,0 +1,1 @@
+import {config,group} from "../lib/integration.js";export default function handler(req,res){res.setHeader("Cache-Control","no-store");if(req.method!=="GET")return res.status(405).end();return res.status(200).json({ready:Boolean(config()&&group()),integration_configured:Boolean(config()),whatsapp_configured:Boolean(group())})}
