@@ -2,36 +2,58 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#075e54">
-  <meta name="description" content="Receba ofertas e achadinhos no WhatsApp.">
+  <meta name="description" content="Entre gratuitamente no grupo Mamãe dos Achadinhos e receba ofertas no WhatsApp.">
   <title>Chat | Mamãe dos Achadinhos</title>
   <link rel="stylesheet" href="/style.css">
   <style>
-    body.chat-page{height:100vh;height:100dvh;overflow:hidden;background:#efeae2;color:#111b21;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    .chat-page .chat-main{height:100%;width:100%;max-width:none;margin:0;padding:0}
+    body.chat-page{margin:0;height:100vh;height:100dvh;overflow:hidden;background:#efeae2;color:#111b21;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .chat-page .chat-main{width:100%;height:100%;max-width:none;margin:0;padding:0}
     .chat-page .shell{height:100%;display:flex;flex-direction:column;border:0;border-radius:0;box-shadow:none;background:#efeae2}
-    .chat-page .phonehead{flex:none;gap:11px;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));min-height:64px;background:#075e54;color:white;border:0;box-shadow:0 1px 3px #0002;z-index:1}
-    .chat-page .phonehead .mark{width:42px;height:42px;border-radius:50%;background:#f4dfd7;color:#b94e52;font-size:29px}
-    .chat-page .phonehead strong{font-size:16px;font-weight:650;line-height:1.3}
-    .chat-page .phonehead small{font-size:12px;color:#e0f0ed;line-height:1.4;margin-top:2px}
+    .chat-page .phonehead{flex:none;background:#075e54;color:#fff;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,calc((100% - 760px)/2)) 10px;gap:12px;min-height:68px;border:0;box-shadow:0 1px 4px #0002;z-index:1}
+    .chat-page .phonehead .mark{width:45px;height:45px;border-radius:50%;background:#f8e5dd;color:#a94349;font-size:30px;line-height:1;border:2px solid #ffffff38}
+    .chat-page .phonehead strong{font-size:16px;font-weight:650;line-height:1.35;letter-spacing:-.2px}
+    .chat-page .phonehead small{font-size:12px;color:#d6eee9;margin-top:3px;line-height:1.3}
     .chat-page #label,.chat-page .track{display:none}
-    .chat-page .messages{height:auto;min-height:0;flex:1;overflow-y:auto;overscroll-behavior:contain;background:transparent;padding:20px max(14px,calc((100% - 880px)/2));gap:9px;scrollbar-width:thin}
-    .chat-page .bubble{position:relative;display:block;max-width:min(83%,560px);padding:10px 13px;background:#fff;color:#111b21;border-radius:0 9px 9px 9px;font-size:15px;line-height:1.45;box-shadow:0 1px 1px #0002;white-space:pre-wrap}
-    .chat-page .bubble.user{background:#d9fdd3;border-radius:9px 0 9px 9px}
-    .chat-page .controls{flex:none;min-height:0;max-height:65%;overflow-y:auto;overscroll-behavior:contain;gap:7px;padding:12px max(14px,calc((100% - 880px)/2)) calc(12px + env(safe-area-inset-bottom,0px));background:#f0f2f5;border-top:1px solid #0000000a;scrollbar-width:thin}
-    .chat-page .reply{width:100%;min-height:44px;background:#fff;border:1px solid #d8e3dc;color:#087c66;border-radius:10px;text-align:center;font-size:14px;font-weight:650;padding:10px 12px}
-    .chat-page .reply:hover{background:#e9f8ef;border-color:#128c7e}
-    .chat-page .secondary{color:#52656d;min-height:28px;text-decoration:none}
-    .chat-page .contact{background:#fff;padding:12px;border-radius:12px;gap:9px}
-    .chat-page .contact label{color:#34444b}
-    .chat-page .contact input:not([type=checkbox]){border:1px solid #d8dfdf;border-radius:9px;background:#fafafa;color:#111b21;padding:10px}
-    .chat-page .contact .consent{color:#52656d}
-    .chat-page .contact input[type=checkbox]{accent-color:#087c66}
-    .chat-page .btn{background:#087c66;border-radius:10px;min-height:44px;padding:12px 15px}
+    .chat-page .conversation{min-height:0;flex:1;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;background-color:#efeae2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='116' viewBox='0 0 116 116'%3E%3Cg stroke='%23998b79' stroke-width='1.1' fill='none' opacity='.17' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 18c-7-8-17 3 0 12 17-9 7-20 0-12zM65 12l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1zM32 74h24v16H32zM30 70h28v4H30zM44 70v20M44 70c-13-1-7-12 0 0 7-12 13-1 0 0M84 62h20v15H84zM88 62v-3a6 6 0 0 1 12 0v3M11 100l4-5 5 5M93 105l5-4 5 4'/%3E%3Ccircle cx='41' cy='42' r='2'/%3E%3Ccircle cx='77' cy='92' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+    .chat-page .thread{width:100%;max-width:780px;margin:0 auto;padding:18px 14px calc(22px + env(safe-area-inset-bottom,0px))}
+    .chat-page .day{display:table;margin:0 auto 12px;padding:5px 12px;color:#54656f;background:#fffdf7;border-radius:7px;font-size:11px;font-weight:600;box-shadow:0 1px 2px #00000012}
+    .chat-page .messages{height:auto;overflow:visible;background:transparent;padding:0;gap:8px}
+    .chat-page .bubble{position:relative;display:block;max-width:min(88%,520px);padding:9px 12px 5px;background:#fff;color:#111b21;border-radius:0 10px 10px 10px;font-size:15px;line-height:1.48;box-shadow:0 1px 1px #0002;white-space:pre-wrap;animation:appear .18s ease-out}
+    .chat-page .bubble::before{content:"";position:absolute;left:-6px;top:0;border-top:8px solid #fff;border-left:7px solid transparent}
+    .chat-page .bubble.user{background:#d9fdd3;border-radius:10px 0 10px 10px}
+    .chat-page .bubble.user::before{left:auto;right:-6px;border-left:0;border-right:7px solid transparent;border-top-color:#d9fdd3}
+    .chat-page .stamp{display:flex;justify-content:flex-end;align-items:center;gap:4px;color:#65757b;font-size:10px;line-height:1.1;margin-top:4px;font-variant-numeric:tabular-nums}
+    .chat-page .stamp svg{width:14px;height:12px;color:#667e73}
+    .chat-page .controls{display:grid;width:min(100%,480px);margin:12px 0 0;padding:0;gap:6px;background:none;overflow:visible}
+    .chat-page .choice-hint{color:#51645d;font-size:11px;font-weight:650;margin:0 0 1px 4px}
+    .chat-page .reply{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:46px;border:1px solid #dce6dd;background:#fff;color:#087c66;border-radius:10px;font-size:14px;font-weight:650;text-align:left;padding:11px 13px;box-shadow:0 1px 2px #0000000c;transition:background .12s,transform .12s}
+    .chat-page .reply:hover{background:#ecf8f0;border-color:#9bcfbb}
+    .chat-page .reply:active{transform:scale(.985)}
+    .chat-page .reply:disabled{opacity:.6;cursor:wait}
+    .chat-page .reply-arrow{font-size:20px;font-weight:400;line-height:1;color:#16856c}
+    .chat-page .secondary{justify-self:start;padding:8px 12px;background:#ffffffdc;color:#485d55;border-radius:8px;text-decoration:none;min-height:40px;font-weight:600}
+    .chat-page .contact{background:#fff;padding:15px;border-radius:12px;gap:11px;box-shadow:0 1px 3px #00000012;min-width:0}
+    .chat-page .contact .form-title{font-weight:750;font-size:15px;margin:0}
+    .chat-page .contact .form-sub{font-size:12px;color:#54656f;margin:-6px 0 2px}
+    .chat-page .contact label{font-size:13px;color:#34444b}
+    .chat-page .contact input:not([type=checkbox]){border:1px solid #d4dfd9;border-radius:9px;background:#f7f9f8;color:#111b21;padding:11px;min-height:46px}
+    .chat-page .contact input:focus{outline:2px solid #128c7e;outline-offset:1px}
+    .chat-page .contact .consent{font-size:12px;color:#52656d;line-height:1.45;align-items:flex-start}
+    .chat-page .contact input[type=checkbox]{accent-color:#087c66;flex:none;width:18px;height:18px;margin:2px 0 0}
+    .chat-page .contact details{padding:0;border:0;font-size:13px;color:#087c66}
+    .chat-page .contact details label{margin-top:7px}
+    .chat-page .btn{background:#087c66;border-radius:9px;min-height:48px;padding:12px 15px;width:100%;font-size:15px}
     .chat-page .btn:hover{background:#075e54}
     .chat-page .note{margin:0}
-    @media(max-width:600px){.chat-page .messages{padding-top:14px}.chat-page .bubble{max-width:88%}.chat-page .controls{padding-top:9px;gap:6px}.chat-page .reply{min-height:44px}}
+    .chat-page .error[hidden]{display:none}
+    .chat-page .trust{flex:none;background:#f5f6f3;text-align:center;color:#59665f;font-size:11px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid #dce0db}
+    .chat-page .trust a{text-decoration:underline}
+    @keyframes appear{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+    @media(prefers-reduced-motion:reduce){.chat-page *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+    @media(max-width:600px){.chat-page .thread{padding:14px 17px 18px}.chat-page .phonehead{padding-left:15px;padding-right:15px}.chat-page .bubble{max-width:91%}.chat-page .controls{width:100%}.chat-page .trust{font-size:10px}}
+    @media(max-height:420px){.chat-page .trust{display:none}.chat-page .phonehead{min-height:52px;padding-top:6px;padding-bottom:6px}.chat-page .phonehead .mark{width:36px;height:36px}}
   </style>
 </head>
 <body class="chat-page">
@@ -39,12 +61,18 @@
     <section class="shell" aria-label="Conversa de cadastro">
       <header class="phonehead">
         <span class="mark" aria-hidden="true">♡</span>
-        <div><strong>Mamãe dos Achadinhos</strong><small>Atendimento virtual</small></div>
+        <div><strong>Mamãe dos Achadinhos</strong><small>Cadastro automático · Grupo de ofertas</small></div>
         <small id="label" class="label" aria-hidden="true">Etapa 1 de 3</small>
       </header>
       <div class="track" aria-hidden="true"><div id="progress"></div></div>
-      <div id="messages" role="log" aria-live="polite" class="messages"></div>
-      <div id="controls" class="controls"></div>
+      <div class="conversation" id="conversation">
+        <div class="thread">
+          <div class="day">Hoje</div>
+          <div id="messages" role="log" aria-live="polite" class="messages"></div>
+          <div id="controls" class="controls"></div>
+        </div>
+      </div>
+      <div class="trust">Participação gratuita · <a href="/privacidade" target="_blank" rel="noopener">Privacidade</a></div>
     </section>
   </main>
   <script src="/chat.js" defer></script>
